@@ -5,9 +5,18 @@
 /*Selector class*/
 
 .container{
-	width: 80%;
+	width: 90%;
 	border: 2px solid red;
-	padding: 20px;
+	padding: 10px;
 	text-align: justify;
 	margin: auto;
 }
+
+header{
+	background: green;
+	width: 100%;
+}
+
+.container main img{
+	width: 100%;
+} 
